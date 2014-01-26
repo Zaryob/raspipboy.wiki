@@ -7,7 +7,7 @@ These steps *should* work with the standard [Raspbian](http://www.raspberrypi.or
 
 I've been developing using the Adafruit [Occidentalis](http://learn.adafruit.com/adafruit-raspberry-pi-educational-linux-distro/overview) distro (I wanted to be sure their [WebIDE](http://learn.adafruit.com/webide/) would work right), and am typing some of this from memory, so some of these steps may need fixing...
 
-1. Update distro:
+* Update distro:
     * **sudo apt-get update**
     * **sudo apt-get dist-upgrade**
 * Set up expected screen size to 640x480: (with overscan fitted to an [Adafruit 3.5" composite-input TFT](http://www.adafruit.com/products/913))
