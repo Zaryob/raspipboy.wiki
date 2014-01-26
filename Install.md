@@ -45,6 +45,11 @@ I've been developing using the Adafruit [Occidentalis](http://learn.adafruit.com
     * Download GPIO and [PiCamera](https://pypi.python.org/pypi/picamera) Python libraries:
         * **sudo apt-get install python-rpi.gpio**
         * **sudo easy_install -U picamera**
+* *(optional)* Set up symbolic-link **/dev/teensy** for Teensy USB-serial port:
+	* Create file:
+		* **/etc/udev/rules.d/99-usb-serial.rules**
+	* Add line to describe the Teensy and generate symlink:
+		* **SUBSYSTEM=="tty", ATTRS{manufacturer}=="Teensyduino", SYMLINK+="teensy"**
 * [Edit **config.py**](Config.md) to tweak Pip-Boy options 
 * Run it!
     * **sudo python main.py**
